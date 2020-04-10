@@ -1,0 +1,1 @@
+Debido a la gran variedad y oferta cambiante de la universidad, los invitamos a visitar la página oficial de la universidad para este tipo de cursos [acá](https://educaciongeneral.uniandes.edu.co/oferta-cursos).
